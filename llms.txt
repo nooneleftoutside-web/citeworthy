@@ -1,0 +1,32 @@
+# Citeworthy
+
+> Citeworthy provides one-time, done-for-you AI Search Readiness Kits for small businesses and the agencies that serve them: a 12-point audit plus ready-to-paste llms.txt, robots.txt AI-crawler patch, JSON-LD structured data, answer-first FAQ copy and markup, title and meta rewrites, content briefs and a 30-day roadmap. Delivered by email in 24-48 hours.
+
+## Key facts
+
+- Quick Fix: $59 USD, one-time. 1-page findings summary, /llms.txt, robots.txt AI-crawler patch, homepage Organization/LocalBusiness JSON-LD, 3 rewritten title/meta pairs, zip of source files, 1 clarification round.
+- Answer-Ready Kit: $127 USD, one-time. Everything in Quick Fix plus a full 12-point audit report, JSON-LD for up to 5 key pages, 6-10 answer-first FAQ Q&As with FAQPage markup, 3 content briefs, a 30-day roadmap, and 2 revision rounds.
+- White-label: available to agencies at the same price ($59 / $127), delivered unbranded. Audits use public pages only; no client contact needed.
+- Delivery: target 24-48 hours after payment and a short intake, by email as PDF plus editable source files.
+- Honest limits: Citeworthy does not guarantee rankings or citations in any AI assistant or search engine. It fixes verifiable readiness signals.
+- Contact: d9559295+ocmoney@gmail.com
+
+## Pages
+
+- [Home](https://nooneleftoutside-web.github.io/citeworthy/): Offer, deliverables, pricing, agency white-label, FAQ and how ordering works.
+- [Sample report](https://nooneleftoutside-web.github.io/citeworthy/sample.html): Illustrative Answer-Ready Kit report for a fictional demo business (findings summary, llms.txt, robots.txt patch, JSON-LD, FAQ markup, titles, content briefs, roadmap).
+
+## Pricing and ordering
+
+- [Pricing](https://nooneleftoutside-web.github.io/citeworthy/#pricing): Quick Fix $59 and Answer-Ready Kit $127.
+- [Agencies](https://nooneleftoutside-web.github.io/citeworthy/#agencies): White-label resale terms.
+- Ordering: email d9559295+ocmoney@gmail.com with the site URL and kit; Citeworthy confirms fit and sends a secure one-time checkout link, then a short intake.
+
+## What is checked
+
+robots.txt AI-crawler rules; /llms.txt presence and format; JSON-LD validity; Organization/LocalBusiness identity; WebSite schema; Service/Offer structure; FAQ content and FAQPage markup; title tags; meta descriptions; heading structure; XML sitemap and indexability; content gaps.
+
+## Contact
+
+- Email: d9559295+ocmoney@gmail.com
+- Site: https://nooneleftoutside-web.github.io/citeworthy/
