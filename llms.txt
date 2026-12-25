@@ -15,6 +15,8 @@
 
 - [Home](https://nooneleftoutside-web.github.io/citeworthy/): Offer, deliverables, pricing, agency white-label, FAQ and how ordering works.
 - [Sample report](https://nooneleftoutside-web.github.io/citeworthy/sample.html): Illustrative Answer-Ready Kit report for a fictional demo business (findings summary, llms.txt, robots.txt patch, JSON-LD, FAQ markup, titles, content briefs, roadmap).
+- [Sample report PDF](https://nooneleftoutside-web.github.io/citeworthy/assets/Citeworthy-Sample-Report.pdf): Downloadable PDF version of the sample report.
+- [Sample kit files (zip)](https://nooneleftoutside-web.github.io/citeworthy/assets/Citeworthy-Sample-Kit.zip): Downloadable example of the editable files included in an Answer-Ready Kit (fictional demo data).
 
 ## Pricing and ordering
 
