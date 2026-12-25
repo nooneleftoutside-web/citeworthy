@@ -1,6 +1,6 @@
 # Citeworthy
 
-> Citeworthy provides one-time, done-for-you AI Search Readiness Kits for small businesses and the agencies that serve them: a 12-point audit plus ready-to-paste llms.txt, robots.txt AI-crawler patch, JSON-LD structured data, answer-first FAQ copy and markup, title and meta rewrites, content briefs and a 30-day roadmap. Delivered by email in 24-48 hours.
+> Citeworthy provides one-time, done-for-you AI Search Readiness Kits for small businesses and the agencies that serve them. Quick Fix ($59) is a 1-page findings summary plus ready-to-paste llms.txt, robots.txt AI-crawler patch, homepage JSON-LD and 3 rewritten title/meta pairs. The Answer-Ready Kit ($127) adds a full 12-point audit report, JSON-LD for up to 5 key pages, answer-first FAQ copy and markup, 3 content briefs and a 30-day roadmap. Delivered by email in 24-48 hours.
 
 ## Key facts
 
